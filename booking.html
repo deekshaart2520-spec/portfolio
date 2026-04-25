@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Book Visit</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        /* BODY + BACKGROUND */
+
+        body {
+            font-family: Poppins;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* BACKGROUND IMAGE */
+
+        .bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c") center/cover no-repeat;
+            z-index: -2;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.65);
+            /* dark overlay */
+            z-index: -1;
+        }
+
+        /* CENTER CONTENT */
+
+        .main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        /* BOOKING BOX */
+
+        .booking-box {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            width: 400px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            font-family: Playfair Display;
+            margin-bottom: 20px;
+        }
+
+        /* PROPERTY INFO */
+
+        .property-info {
+            background: #F1F5F9;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        /* INPUTS */
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+        }
+
+        /* BUTTON */
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #0F172A;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        button:hover {
+            background: #CBA135;
+            transform: translateY(-2px);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #0F172A;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="bg"></div>
+    <div class="overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <div class="booking-box">
+
+            <h2>Schedule Visit</h2>
+
+            <div class="property-info" id="propertyInfo"></div>
+
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Email">
+            <input type="date">
+            <input type="time">
+
+            <button>Confirm Booking</button>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Estate. All Rights Reserved | Designed with Luxury UI
+    </footer>
+
+    <script>
+
+        let name = localStorage.getItem("propertyName");
+        let location = localStorage.getItem("propertyLocation");
+        let price = localStorage.getItem("propertyPrice");
+
+        document.getElementById("propertyInfo").innerHTML = `
+<strong>${name}</strong><br>
+${location}<br>
+${price}
+`;
+
+    </script>
+
+</body>
+
+</html>

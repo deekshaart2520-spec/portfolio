@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estate Luxury</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+    <!-- ends -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <div class="logo">
+                <i class="fa-solid fa-building"></i>
+                <span>ESTATE</span>
+            </div>
+
+            <ul class="menu">
+                <li><a href="index.html#Home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#properties">Properties</a></li>
+                <li><a href="index.html#agents">Agents</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <button class="nav-btn">Find A House</button>
+
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="Home">
+
+        <div class="hero-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="hero-content reveal">
+
+                <h5 class="tag">Luxury Real Estate</h5>
+
+                <h1>
+                    Find Your <span>Dream</span> <br>
+                    Home Today
+                </h1>
+
+                <p class="desc">
+                    Explore premium villas, modern apartments and peaceful homes
+                    in the best locations with trusted real estate experts.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary-btn">Explore Properties</button>
+                    <button class="secondary-btn">Contact Agent</button>
+                </div>
+
+                <!-- TRUST STATS -->
+                <div class="hero-stats">
+                    <div>
+                        <h3>1200+</h3><span>Properties</span>
+                    </div>
+                    <div>
+                        <h3>4500+</h3><span>Clients</span>
+                    </div>
+                    <div>
+                        <h3>15+</h3><span>Years Exp.</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="hero-image reveal">
+
+                <div class="hero-slider">
+
+                    <img class="slide active" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+                    <img class="slide" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+                    <img class="slide" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+                    <img class="slide" src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- GLASS SEARCH BAR -->
+        <div class="search-wrapper reveal">
+
+            <div class="search-glass">
+                <input type="text" placeholder="Location">
+
+                <select>
+                    <option>Property Type</option>
+                    <option>Villa</option>
+                    <option>Apartment</option>
+                    <option>Office</option>
+                </select>
+
+                <select>
+                    <option>Budget</option>
+                    <option>$100k - $300k</option>
+                    <option>$300k - $600k</option>
+                    <option>$600k+</option>
+                </select>
+
+                <button class="search-btn">Search Property</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- STATS -->
+    <section class="stats-section">
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <i class="fa-solid fa-house"></i>
+                <h2 class="counter" data-target="1200">0</h2>
+                <p>Listed Properties</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-users"></i>
+                <h2 class="counter" data-target="4500">0</h2>
+                <p>Happy Clients</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-award"></i>
+                <h2 class="counter" data-target="100">0</h2>
+                <p>Awards Won</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROPERTIES -->
+    <section class="properties" id="properties">
+
+        <div class="container">
+
+            <h2 class="section-title">Popular Homes</h2>
+            <p class="section-sub">Explore our handpicked luxury properties</p>
+
+            <div class="grid">
+
+                <!-- CARD -->
+                <div class="card reveal">
+
+                    <div class="card-img">
+                        <img src="property.jpg">
+                        <div class="price">$750,000</div>
+                    </div>
+
+                    <div class="card-info">
+                        <h3>Modern Villa</h3>
+                        <p class="location">California</p>
+
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Bath</span>
+                            <span><i class="fa-solid fa-vector-square"></i> 2000 sqft</span>
+                        </div>
+
+                        <button class="book-btn" onclick="bookProperty('Modern Villa','California','$750,000')">
+                            Book Visit
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+                <div class="card reveal">
+
+                    <div class="card-img">
+                        <img src="pro 2.jpg">
+                        <div class="price">$950,000</div>
+                    </div>
+
+                    <div class="card-info">
+                        <h3>Luxury Apartment</h3>
+                        <p class="location">New York</p>
+
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                            <span><i class="fa-solid fa-vector-square"></i> 2500 sqft</span>
+                        </div>
+
+                        <button class="book-btn" onclick="bookProperty('Luxury Apartment','New York','$950,000')">
+                            Book Visit
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+                <div class="card reveal">
+
+                    <div class="card-img">
+                        <img src="pro 3.jpg">
+                        <div class="price">$1,600,000</div>
+                    </div>
+
+                    <div class="card-info">
+                        <h3>Glass House</h3>
+                        <p class="location">Miami</p>
+
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 4 Bath</span>
+                            <span><i class="fa-solid fa-vector-square"></i> 2800 sqft</span>
+                        </div>
+
+                        <button class="book-btn" onclick="bookProperty('Luxury Apartment','Miami','1,600,000')">
+                            Book Visit
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- properties section ends -->
+
+
+
+
+
+    <!-- apartment section -->
+    <section class="properties">
+
+        <div class="container">
+
+            <h2 class="section-title">Trending Homes You'll Love</h2>
+            <p class="section-sub">Explore premium homes, villas, apartments and offices</p>
+
+            <!-- FILTERS -->
+            <div class="filters">
+                <button data-filter="all">All</button>
+                <button data-filter="villa">Villa</button>
+                <button data-filter="apartment">Apartment</button>
+                <button data-filter="office">Office</button>
+                <button data-filter="flat">Flat</button>
+                <button data-filter="house">Small House</button>
+            </div>
+            <!-- GRID -->
+            <div class="property-grid">
+
+                <!-- CARD -->
+                <div class="card" data-category="villa">
+
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+                        <span class="badge">For Sale</span>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Goa, India</p>
+                        <h3>Serenity Ridge Villa</h3>
+
+                        <div class="details">
+                            <span><i class="fa-solid fa-bed"></i> 3 Bed</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                            <span> 2100 sqft</span>
+                        </div>
+
+                        <div class="card-bottom">
+                            <h4>₹2.8 Cr</h4>
+                            <button>View Details →</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CARD -->
+                <div class="card" data-category="apartment">
+
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+                        <span class="badge">For Sale</span>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Mumbai</p>
+                        <h3>Skyline Luxury Apartment</h3>
+
+                        <div class="details">
+                            <span><i class="fa-solid fa-bed"></i> 2 Bed</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                            <span> 1500 sqft</span>
+                        </div>
+
+                        <div class="card-bottom">
+                            <h4>₹1.2 Cr</h4>
+                            <button>View Details →</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CARD -->
+                <div class="card" data-category="office">
+
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+                        <span class="badge">Commercial</span>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Bangalore</p>
+                        <h3>Corporate Office Hub</h3>
+
+                        <div class="details">
+                            <span><i class="fa-solid fa-building"></i>Office</span>
+                            <span> 2000 sqft</span>
+                            <span>Fully Furnished</span>
+                        </div>
+
+                        <div class="card-bottom">
+                            <h4>₹1.8 Cr</h4>
+                            <button>View Details →</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CARD -->
+                <div class="card" data-category="flat">
+
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+                        <span class="badge">For Sale</span>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Delhi</p>
+                        <h3>Urban Nest Flat</h3>
+
+                        <div class="details">
+                            <span><i class="fa-solid fa-bed"></i> 2 Bed</span>
+                            <span><i class="fa-solid fa-bath"></i>2 Bath</span>
+                            <span> 1200 sqft</span>
+                        </div>
+
+                        <div class="card-bottom">
+                            <h4>₹75 Lakh</h4>
+                            <button>View Details →</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CARD -->
+                <div class="card" data-category="house">
+
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+                        <span class="badge">For Sale</span>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Shimla</p>
+                        <h3>Green Cottage House</h3>
+
+                        <div class="details">
+                            <span><i class="fa-solid fa-bed"></i> 3 Bed</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                            <span>1600 sqft</span>
+                        </div>
+
+                        <div class="card-bottom">
+                            <h4>₹90 Lakh</h4>
+                            <button>View Details →</button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+                <div class="card" data-category="house">
+
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+                        <span class="badge">For Sale</span>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Shimla</p>
+                        <h3>Green Cottage House</h3>
+
+                        <div class="details">
+                            <span><i class="fa-solid fa-bed"></i> 3 Bed</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                            <span> 1600 sqft</span>
+                        </div>
+
+                        <div class="card-bottom">
+                            <h4>₹90 Lakh</h4>
+                            <button>View Details →</button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="about-container">
+
+            <!-- LEFT SIDE IMAGES -->
+            <div class="about-images reveal">
+
+                <img class="img-main" src="house.jpg">
+                <img class="img-small" src="house 2.jpg">
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="about-text reveal">
+
+                <h5 class="tag">ABOUT US</h5>
+
+                <h2>
+                    We Build <span>Trust</span> & <span>Luxury</span>
+                </h2>
+
+                <div class="line"></div>
+
+                <p class="main-text">
+                    We help clients discover premium homes that combine modern architecture,
+                    comfort and perfect locations.
+                </p>
+
+                <p class="sub-text">
+                    With over 15 years of experience, we specialize in delivering high-end
+                    real estate solutions tailored to your lifestyle and investment goals.
+                </p>
+
+                <!-- FEATURES -->
+                <div class="about-features">
+                    <div><i class="fa-solid fa-check"></i> Premium Locations</div>
+                    <div><i class="fa-solid fa-check"></i> Trusted Agents</div>
+                    <div><i class="fa-solid fa-check"></i> Modern Design</div>
+                </div>
+
+                <button class="secondary-btn">Learn More</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- what are you looking -->
+
+
+    <section class="category">
+
+        <h2>What Are You Looking For?</h2>
+
+        <div class="category-grid">
+
+            <div class="cat-card">
+                <i class="fa-solid fa-house"></i>
+                <p>Home</p>
+            </div>
+
+            <div class="cat-card">
+                <i class="fa-solid fa-building"></i>
+                <p>Apartment</p>
+            </div>
+
+            <div class="cat-card">
+                <i class="fa-solid fa-city"></i>
+                <p>Commercial</p>
+            </div>
+
+            <div class="cat-card">
+                <i class="fa-solid fa-key"></i>
+                <p>Rent</p>
+            </div>
+
+            <div class="cat-card">
+                <i class="fa-solid fa-hotel"></i>
+                <p>New Buildings</p>
+            </div>
+
+            <div class="cat-card more">
+                <p>More →</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- buy and sell -->
+    <section class="services" id="services">
+
+        <h2 class="section-title">Your Complete Real Estate Solution</h2>
+        <p class="sub">Buy, Sell & Rent properties with ease and confidence</p>
+
+        <div class="service-grid">
+
+            <!-- BUY -->
+            <div class="service-card">
+
+                <div class="overlay"></div>
+
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+
+                <div class="content">
+                    <h3>Buy Property</h3>
+                    <p>Discover premium homes in top locations tailored to your lifestyle.</p>
+                    <button>Explore Homes</button>
+                </div>
+
+            </div>
+
+            <!-- SELL -->
+            <div class="service-card">
+
+                <div class="overlay"></div>
+
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa">
+
+                <div class="content">
+                    <h3>Sell Property</h3>
+                    <p>List your property and get the best market value instantly.</p>
+                    <button>Start Selling</button>
+                </div>
+
+            </div>
+
+            <!-- RENT -->
+            <div class="service-card">
+
+                <div class="overlay"></div>
+
+                <img src="sell.jpg">
+
+                <div class="content">
+                    <h3>Rent Property</h3>
+                    <p>Find rental homes with modern amenities and great locations.</p>
+                    <button>Find Rentals</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AGENTS -->
+    <section class="agents" id="agents">
+
+        <div class="container">
+
+            <h2 class="section-title">Meet Our Agents</h2>
+            <p class="section-sub">Professional experts helping you find your dream home</p>
+
+            <div class="agent-grid">
+
+                <!-- CARD -->
+                <div class="agent-card">
+
+                    <div class="agent-img">
+                        <img src="360_F_1924035011_JyvtJNByiTms0woooP9b1vZKrEU1cCWA.jpg">
+
+                        <!-- HOVER OVERLAY -->
+                        <div class="overlay">
+                            <button>Contact Agent</button>
+                        </div>
+
+                    </div>
+
+                    <div class="agent-info">
+                        <h3>Olivia Smith</h3>
+                        <p class="role">Luxury Consultant</p>
+
+                        <p class="desc">
+                            Expert in premium villas and modern homes with 8+ years of experience.
+                        </p>
+
+                        <div class="social">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+                <div class="agent-card">
+
+                    <div class="agent-img">
+                        <img src="360_F_224869519_aRaeLneqALfPNBzg0xxMZXghtvBXkfIA.jpg">
+
+                        <div class="overlay">
+                            <button>Contact Agent</button>
+                        </div>
+
+                    </div>
+
+                    <div class="agent-info">
+                        <h3>James Brown</h3>
+                        <p class="role">Senior Agent</p>
+
+                        <p class="desc">
+                            Specialist in luxury apartments and commercial investments.
+                        </p>
+
+                        <div class="social">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD -->
+                <div class="agent-card">
+
+                    <div class="agent-img">
+                        <img src="360_F_270343143_8pIbNFLxRNAEfK8uQv8JRpLtR9X9nlIm (1).jpg">
+
+                        <div class="overlay">
+                            <button>Contact Agent</button>
+                        </div>
+
+                    </div>
+
+                    <div class="agent-info">
+                        <h3>Sophia Lee</h3>
+                        <p class="role">Investment Expert</p>
+
+                        <p class="desc">
+                            Helping clients find profitable real estate opportunities worldwide.
+                        </p>
+
+                        <div class="social">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial">
+
+        <div class="container">
+
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-sub">Real experiences from our happy clients</p>
+
+            <div class="testimonial-grid">
+
+                <!-- CARD 1 -->
+                <div class="testimonial-card">
+                    <img src="ladka.jpg">
+
+                    <p class="review">
+                        Amazing experience! The team helped me find the perfect home quickly and smoothly.
+                    </p>
+
+                    <h4>Kevin Durant</h4>
+                    <span>Founder</span>
+
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="testimonial-card">
+                    <img src="ladki.jpg">
+
+                    <p class="review">
+                        Very professional service and great communication. Highly recommended!
+                    </p>
+
+                    <h4>Sophia Lee</h4>
+                    <span>Investor</span>
+
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="testimonial-card">
+                    <img src="ladka 2.jpg">
+
+                    <p class="review">
+                        Best real estate experience I’ve ever had. Smooth and stress-free process.
+                    </p>
+
+                    <h4>James Brown</h4>
+                    <span>Client</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="contact-container">
+
+            <!-- LEFT SIDE -->
+            <div class="contact-info">
+
+                <h2>Get In Touch</h2>
+                <p class="sub">
+                    We’re here to help you find your dream property. Reach out to us anytime.
+                </p>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>estate@email.com</span>
+                </div>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+91 98765 43210</span>
+                </div>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Ghaziabad, India</span>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+            <div class="contact-form">
+
+                <h3>Send Message</h3>
+
+                <form>
+
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+    <section class="map-section">
+
+        <div class="container">
+
+            <h2 class="section-title">Find Us On Map</h2>
+            <p class="section-sub">Visit our office or explore property locations easily</p>
+
+            <div class="map-wrapper">
+
+                <!-- MAP -->
+                <iframe src="https://www.google.com/maps?q=ghaziabad&output=embed">
+                </iframe>
+
+                <!-- OVERLAY CARD -->
+                <div class="map-card">
+                    <h4>Our Office</h4>
+                    <p>Ghaziabad, Uttar Pradesh, India</p>
+                    <span>Mon - Sat | 9AM - 7PM</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- LOGO + ABOUT -->
+            <div class="footer-col">
+                <h3>ESTATE</h3>
+                <p>
+                    Find your dream home with trusted real estate experts.
+                    We provide premium properties with modern lifestyle.
+                </p>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Properties</a></li>
+                    <li><a href="#">Agents</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p> Ghaziabad, India</p>
+                <p> +91 98765 43210</p>
+                <p>✉ estate@email.com</p>
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footer-bottom">
+            <p>© 2026 ESTATE. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
